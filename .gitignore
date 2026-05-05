@@ -1,0 +1,10 @@
+# Claude Code
+.claude/
+
+# Specs & Docs
+SPEC.md
+docs/
+
+# OS
+.DS_Store
+Thumbs.db
